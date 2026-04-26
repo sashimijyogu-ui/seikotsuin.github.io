@@ -1,0 +1,1 @@
+# seikotsuin.github.io
